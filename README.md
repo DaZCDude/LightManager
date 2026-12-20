@@ -31,4 +31,4 @@ The app however still needs the network-permission to work.
 | Automation               | ❌         |
 
 ## Installation
-<a href="https://intradeus.github.io/http-protocol-redirector?r=obtainium://add/github.com/DaZCDude/LBManager"><img src="https://raw.githubusercontent.com/ImranR98/Obtainium/b1c8ac6f2ab08497189721a788a5763e28ff64cd/assets/graphics/badge_obtainium.png" alt="Obtainium" width="30%"></a>
+<a href="https://intradeus.github.io/http-protocol-redirector?r=obtainium://add/github.com/DaZCDude/LightManager"><img src="https://raw.githubusercontent.com/ImranR98/Obtainium/b1c8ac6f2ab08497189721a788a5763e28ff64cd/assets/graphics/badge_obtainium.png" alt="Obtainium" width="30%"></a>
