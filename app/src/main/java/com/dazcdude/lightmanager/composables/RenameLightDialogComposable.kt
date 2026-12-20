@@ -10,11 +10,12 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import com.dazcdude.lightmanager.LightObject
 import com.dazcdude.lightmanager.viewmodels.MainViewModel
 
 @Composable
-fun RenameLightDialogComposable(mainViewModel: MainViewModel, onDismissRequest: () -> Unit, lightIp: String) {
-    var saveDisplayName by remember { mutableStateOf("") }
+fun RenameLightDialogComposable(mainViewModel: MainViewModel, onDismissRequest: () -> Unit, lightObject: LightObject) {
+    var saveDisplayName by remember { mutableStateOf(lightObject.displayName) }
 
     AlertDialog(
         onDismissRequest = onDismissRequest,
@@ -32,7 +33,7 @@ fun RenameLightDialogComposable(mainViewModel: MainViewModel, onDismissRequest: 
         confirmButton = {
             TextButton(
                 onClick = {
-                    mainViewModel.saveLight(lightIp, saveDisplayName)
+                    mainViewModel.saveLight(lightObject.ip, saveDisplayName)
 
                     saveDisplayName = ""
 

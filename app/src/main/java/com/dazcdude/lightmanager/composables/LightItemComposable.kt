@@ -56,7 +56,7 @@ fun LightItemComposable(mainViewModel: MainViewModel, lightObject: LightObject) 
         mainViewModel.loadLightItemData(lightObject.ip)
     }
 
-    if (isEditingDisplayName) { RenameLightDialogComposable(mainViewModel, {isEditingDisplayName = false}, lightObject.ip) }
+    if (isEditingDisplayName) { RenameLightDialogComposable(mainViewModel, {isEditingDisplayName = false}, lightObject) }
 
     // Bottom sheet UI
     if (showSheet) {
